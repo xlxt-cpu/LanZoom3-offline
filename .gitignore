@@ -1,0 +1,28 @@
+# Binary artifacts and private signing material — never commit
+*.apk
+*.keystore
+*.jks
+*.log
+*.dex
+original.apk
+original/
+dump_output/
+dump_fixed/
+smali_tmp/
+smali_dedup/
+apktool_out/
+signed_out/
+build/
+*.idsig
+*.so
+
+# Local working trees, generated reports, and Python caches
+working/
+reports/
+__pycache__/
+*.py[cod]
+.venv/
+
+# Operating-system clutter
+.DS_Store
+Thumbs.db

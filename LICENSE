@@ -1,0 +1,28 @@
+MIT License
+
+Copyright (c) 2026 LanZoom3 offline-modification archive contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+适用范围说明
+------------
+上述 MIT 许可仅适用于本仓库中由归档者原创的说明文档与补丁脚本，不代表
+对 LanZoom3 原应用、原始 APK、反编译代码、商标、第三方 SDK 或任何第三方
+知识产权授予许可。本仓库是非官方、非商业的个人技术归档，与原作者及厂商
+无关联，也未获得其认可或授权。原应用及第三方 SDK 的版权归各自权利人所有。
