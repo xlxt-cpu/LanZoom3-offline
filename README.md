@@ -1,4 +1,37 @@
-# LanZoom3 离线修改版（非官方）
+<div align="center">
+
+<img src="docs/icon.png" width="88" height="88" alt="LanZoom3 Offline">
+
+# LanZoom3 · 离线修改版
+
+去除 libjiagu 2020 加固、绕过失效服务器登录，并针对 S2 手表本地使用场景完成稳定性与离线降级修补。
+
+基于 `com.zstime.lanzoom3` 1.7.3 的个人归档版本；默认 S2 设备类型，保留本地 SQLite、BLE 与核心计步能力，移除对线上服务器的启动依赖。
+
+[![Download APK](https://img.shields.io/badge/Download_APK-v1.7.3--offline-0090ff?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest)
+[![GitHub Release Assets](https://img.shields.io/badge/GitHub_Release_Assets-APK_%26_SHA256-24292f?style=for-the-badge&logo=github&logoColor=white)](../../releases/latest)
+
+![release](https://img.shields.io/badge/release-v1.7.3--offline%20(174)-e03131?style=flat-square)
+![platform](https://img.shields.io/badge/platform-Android%20%7C%20S2%20Default-1971c2?style=flat-square)
+![shell](https://img.shields.io/badge/shell-libjiagu%202020%20Removed-2f9e44?style=flat-square)
+![offline](https://img.shields.io/badge/status-Offline%20Ready-0ca678?style=flat-square)
+![storage](https://img.shields.io/badge/storage-Local%20SQLite%20%2B%20Prefs-495057?style=flat-square)
+![notice](https://img.shields.io/badge/notice-Non--Official%20Archive-868e96?style=flat-square)
+
+[下载](#下载安装) · [修改内容](#修改摘要) · [校验与签名](#发布包) · [已知限制](#已知限制)
+
+</div>
+
+---
+
+## 下载安装
+
+- **最终 APK**：请在 GitHub Releases 附件中下载 `patched_signed.apk`
+- **版本**：`1.7.3-offline` / `versionCode 174`
+- **大小**：`23,751,433` 字节
+- **SHA-256**：
+  ```text
+  ec9134eea36d8b847ac80175e1b80446d9c6484b58367db43b0798b029079c8f# LanZoom3 离线修改版（非官方）
 
 > **非官方声明**：这是对应用所做兼容性修复的离线修改版本，仅用于个人学习与备份。与原应用开发者、LanZoom、手表厂商、友盟及其他 SDK 厂商均无关联。原应用、第三方 SDK、商标与相关代码的版权归各自权利人所有。
 
